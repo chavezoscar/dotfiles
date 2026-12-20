@@ -24,9 +24,9 @@ if [ -d ~/.bashrc.d ]; then
 fi
 
 # Changes ls to eza 
-alias ls="eza -alT --long --level=2"
+alias ls='eza -alT --long --level=2'
 # Changes cd to use zoxide
-alias cd="z"
+alias cd='z'
 
 unset rc
 
