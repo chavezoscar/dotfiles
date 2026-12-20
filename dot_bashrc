@@ -25,6 +25,8 @@ fi
 
 # Changes ls to eza 
 alias ls="eza -alT --long --level=2"
+# Changes cd to use zoxide
+alias cd="z"
 
 unset rc
 ### bling.sh source start
