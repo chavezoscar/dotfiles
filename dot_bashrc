@@ -23,13 +23,15 @@ if [ -d ~/.bashrc.d ]; then
     done
 fi
 
-unset rc
-
 # Changes ls to eza 
 alias ls="eza -alT --long --level=2"
 # Changes cd to use zoxide
 alias cd="z"
 
+unset rc
+
 ### bling.sh source start
 test -f /usr/share/bazzite-cli/bling.sh && source /usr/share/bazzite-cli/bling.sh
 ### bling.sh source end
+
+eval "$(starship init bash)"
